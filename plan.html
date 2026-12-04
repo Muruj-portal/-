@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>خطة السداد | JMG</title>
+<meta name="theme-color" content="#000000"><link rel="icon" href="assets/favicon.png"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="assets/icon-512.png">
+<!-- بدّل USERNAME وREPO برابط موقعك ليظهر الأيقونة في معاينة الرابط -->
+<meta property="og:title" content="JMG | خطة السداد"><meta property="og:image" content="https://USERNAME.github.io/REPO/assets/icon-512.png"><meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<style>
+/* صفحة خطة السداد */
+.pp-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0 1rem;padding:1.2rem 1.2rem .4rem;margin-bottom:1rem}
+.pp-g .full{grid-column:1/-1}
+.pp-g input[type=date]{color-scheme:dark}
+.pp-du{display:flex;gap:.5rem}.pp-du input{flex:1;min-width:0}.pp-du select{width:84px;flex:none}
+.pp-lm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.8rem;margin-bottom:.8rem}
+.pp-lc{padding:.9rem 1rem .2rem;border-radius:16px}.pp-lc b{display:block;color:var(--g);font-size:.9rem;margin-bottom:.4rem}
+.pp-ac{display:flex;gap:.6rem;flex-wrap:wrap;margin:0 0 1rem}
+.pp-w{display:none;margin-bottom:1rem;padding:.8rem 1rem;border-radius:14px;border:1px solid #c0504d88;background:#c0504d1a;color:#f0a8a5}.pp-w.on{display:block}
+.pp-s{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.8rem;margin-bottom:1rem}
+.pp-s .gl{padding:.8rem 1rem;border-radius:16px}.pp-s small{display:block;color:var(--m);font-size:.8rem}.pp-s b{font-size:1.3rem;color:var(--g2);font-variant-numeric:tabular-nums}
+.pp-tw{overflow-x:auto;border-radius:16px;padding:0}
+.pp-t{width:100%;border-collapse:collapse;font-size:.92rem}
+.pp-t th{background:rgb(var(--gr)/0.14);color:var(--g2);padding:.8rem;text-align:start;white-space:nowrap}
+.pp-t td{padding:.7rem .8rem;border-top:1px solid #ffffff14;white-space:nowrap}
+.pp-t td.v{font-weight:800;color:var(--g2);font-variant-numeric:tabular-nums}.pp-t td.n{color:var(--m);white-space:normal}
+.pp-t tr.sp td{background:rgb(var(--gr)/0.06)}
+.pp-t tfoot td{background:rgb(var(--gr)/0.14);color:var(--g2);font-weight:800}
+.pp-ph{display:none}
+/* الطباعة: الموقع كله مقفول للطباعة، ما عدا الصفحة دي */
+@media print{
+ @page{margin:14mm}
+ body.pp{display:block!important;background:#fff!important;color:#000!important}
+ body.pp::before,body.pp::after{display:none!important}
+ body.pp #top,body.pp #dock,body.pp .np,body.pp .toast{display:none!important}
+ body.pp .pg{padding:0;max-width:none}
+ body.pp .gl{background:#fff!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-color:#d8c79a!important}
+ body.pp .pp-s .gl{background:#f4efe2!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body.pp .pp-s small{color:#6b5a2a}body.pp .pp-s b{color:#000}
+ body.pp .pp-t th,body.pp .pp-t tfoot td{background:#0a0a0c!important;color:#E6C877!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body.pp .pp-t td{color:#111;border-top:1px solid #ddd}body.pp .pp-t td.v{color:#000}
+ body.pp .pp-t tr.sp td{background:#f6eccd!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body.pp .pp-ph{display:block;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid #0a0a0c}
+ .pp-ph .tp{display:flex;align-items:center;justify-content:space-between;gap:16px}
+ .pp-ph .lg{height:60px;background:#0a0a0c;border-radius:8px;padding:6px 14px;display:inline-flex;align-items:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .pp-ph .lg img{height:48px}
+ .pp-ph .ti{text-align:end}.pp-ph .ti b{font-size:22px;color:#0a0a0c}.pp-ph .ti div{font-size:13px;color:#555}
+ .pp-ph .inf{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;margin-top:12px;font-size:13.5px;color:#333}.pp-ph .inf b{color:#0a0a0c}
+}
+</style>
+</head><body class="pp"><header id="top"></header><div id="app"></div><div id="dock" class="gl" style="display:none"></div>
+<script src="config.js"></script><script src="js/core.js"></script><script src="js/plan.js"></script></body></html>
